@@ -1,4 +1,10 @@
-"""Write the entry text to /output/entry.txt."""
+"""Write the entry text to /output/entry.txt.
+
+Craft note: the excuse escalates in three beats — hidden keys, the dog
+as furniture, and a cartoon ransom — so each clause raises the absurdity
+while staying one sentence. The entry text is fixed; this module only
+validates its length and writes it out unchanged.
+"""
 
 import os
 from pathlib import Path
